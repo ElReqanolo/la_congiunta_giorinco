@@ -396,3 +396,11 @@ ol.src li { padding-left: 2px; }
 @media (max-height: 520px) and (min-width: 560px) and (max-width: 1199px) {
   .site-header { grid-template-columns: auto auto minmax(0, 1fr) auto auto; grid-template-areas: "menu brand bar theme set"; }
 }
+
+/* ---------- Ausarbeitung: Gliederung und PDF-Vorschau ---------- */
+.dtoc { margin: 0; padding-left: 22px; columns: 2 16rem; column-gap: var(--sp-5); }
+.dtoc li { break-inside: avoid; }
+.doc-view { display: block; width: 100%; height: min(80vh, 1100px); border: 1px solid var(--c-line-strong); border-radius: var(--r-control); background: #fff; }
+.doc-view p { padding: var(--sp-4); color: var(--c-text); }
+/* Handys zeigen eingebettete PDFs kaum an: dort nur die Knöpfe */
+@media (pointer: coarse), (max-width: 719px) { .doc-view { display: none; } }

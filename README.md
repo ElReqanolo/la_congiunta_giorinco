@@ -1,13 +1,13 @@
 # La Congiunta, Giornico – interaktives 3D-Modell
 
-Ein begehbares 3D-Modell von **La Congiunta** in Giornico (Tessin), dem Haus für Reliefs und Halbfiguren von Hans Josephsohn, gebaut 1986–1992 nach Plänen von Peter Märkli. Die Website läuft im Browser, auf Rechnern ebenso wie auf Tablets und Handys; sie braucht keinen Build-Schritt.
+Ein begehbares 3D-Modell von **La Congiunta** in Giornico (Tessin), dem Haus für Reliefs und Halbfiguren von Hans Josephsohn, gebaut 1989–1992 nach Plänen von Peter Märkli und Stefan Bellwalder. Die Website läuft im Browser, auf Rechnern ebenso wie auf Tablets und Handys; sie braucht keinen Build-Schritt.
 
 **Online ansehen:** https://elreqanolo.github.io/la_congiunta_giorinco/
 
 **Inhalt des Modells**
 
 - Gebäude nach Grundriss und Schnitten bei Pireddu (2025), pixelgenau vermessen: ≈ 42,40 × 5,25 m außen (innen 4,60 m nach Peter Märkli, Wände daraus ≈ 0,33 m), Raumlängen ≈ 7,33 / 17,45 / 17,55 m, Türen ≈ 0,85 × 2,15 m, Zellentrakt ≈ 12,82 × 3,34 m; Länge, Breite, Drehung (≈ 21°), Lichtgaden und Höhensprünge mit dem Gebäudemodell swissBUILDINGS3D von swisstopo abgeglichen
-- Dach und Lichtgaden nach Peter Märkli (Interview, VernissageTV 2011): Flachdach aus Holz-Dreischichtplatten auf Stahlträgern mit beschichteter Bitumenbahn, über den drei Haupträumen aufgeschnitten für den Lichtgaden; seitlich lichtstreuende Platten (Plexiglas) im Stahlrahmen, oben geschlossen. Innen fällt kein direktes Sonnenlicht und kein Schatten; die Räume sind diffus beleuchtet, die Helligkeit folgt Sonnenstand und Wolken. Die Zellen haben je ein kleines Oblicht mit senkrechtem Lichteinfall
+- Dach und Lichtgaden nach Peter Märkli (Interview, VernissageTV 2012): Flachdach aus Holz-Dreischichtplatten auf Stahlträgern mit beschichteter Bitumenbahn, über den drei Haupträumen aufgeschnitten für den Lichtgaden; seitlich lichtstreuende Platten (Plexiglas) im Stahlrahmen, oben geschlossen. Innen fällt kein direktes Sonnenlicht und kein Schatten; die Räume sind diffus beleuchtet, die Helligkeit folgt Sonnenstand und Wolken. Die Zellen haben je ein kleines Oblicht mit senkrechtem Lichteinfall
 - Keller (Lager) unter Raum 3 und dem Zellentrakt nach Kellergrundriss und Schnitten: Boden ≈ 2,44 m unter dem Erdgeschoss, Zugang über eine Außentreppe im Schacht an der Westwand mit breiter Öffnung ins Lager und schmaler Tür in den Zellenkeller; im Rundgang begehbar (Anker `#keller`), der Umriss erscheint mit „Maße“ gestrichelt
 - Exponate nach Hans Josephsohn: Flachreliefs, Hochreliefs und Halbfiguren aus Messing mit grob bearbeiteter Oberfläche (Formen frei nachempfunden, keine Abbilder der einzelnen Werke); die Halbfiguren stehen auf Betonsockeln, die von der Wand abgerückt sind
 - Gelände aus den Höhenmodellen und Luftbildern von swisstopo; Dorf entlang des Wegs mit echten Grundrissen, Höhen und Dachformen aus swissBUILDINGS3D 2.0 (Wandfarben nach Street View, Dachfarben aus dem Luftbild); übrige Häuser, Bahn, Straßen und Brücken nach OpenStreetMap
@@ -16,6 +16,7 @@ Ein begehbares 3D-Modell von **La Congiunta** in Giornico (Tessin), dem Haus fü
 - Fluss: Der Ticino fließt; Schaumstreifen und Wellen ziehen flussabwärts, Glanzlichter wandern mit der Strömung (Schalter „Fluss“ hält das Wasser an, unabhängig vom Wind)
 - Rundgang mit dreizehn Infoschildern (drei am und im begehbaren Keller), Maßangaben und Quellenliste
 - Grundrisse Erdgeschoss und Untergeschoss im Maßstab 1:200 (Blatt A3, Darstellung nach DIN 1356-1), von Claude (KI von Anthropic) aus den Maßen des Modells gezeichnet: im „Menü“ unter „Grundrisse“, auch groß anzeigbar (mit der Maus ziehen zum Verschieben) und auf A3 quer im Maßstab 1:200 druckbar, dazu als SVG in `assets/plans/`. Es sind Rekonstruktionen (etwa ±0,10 m), keine Pläne des Architekten.
+- Ausarbeitung der Gruppe als PDF im „Menü“ unter „Ausarbeitung“: herunterladen, im Browser öffnen oder als Vorschau lesen (`assets/docs/la-congiunta-ausarbeitung.pdf`); Baujahre, Architekten und Daten der Seite sind mit ihr abgeglichen
 - Film „Weg zum Museum“: Schlüssel in der Osteria holen und zu Fuß über die zwei alten Steinbrücken talaufwärts zum Bau (Weg nach den Angaben der Stiftung, Linienführung nach OpenStreetMap angenähert)
 
 ## Bedienung
@@ -75,6 +76,7 @@ assets/img/           Luftbilder, Texturen, Masken
 assets/data/          Höhenmodell, OpenStreetMap, swissBUILDINGS3D (JSON)
 assets/fonts/         TeX Gyre Heros und Pagella (GUST Font License)
 assets/plans/         Grundrisse als SVG (Blatt A3, M 1:200), gezeichnet von Claude (KI)
+assets/docs/          Ausarbeitung der Gruppe als PDF (Menü „Ausarbeitung“)
 tools/build_standalone.py   baut alles zu einer einzigen HTML-Datei zusammen
 tools/grundrisse.js   zeichnet die Grundrisse (SVG) aus den Modellmaßen: node tools/grundrisse.js assets/plans/la-congiunta-grundrisse.svg
 tools/texturen.js     erzeugt die Beton- und Bodentexturen aus CC0-Vorlagen (im Browser)

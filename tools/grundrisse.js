@@ -342,7 +342,7 @@ function grundrisse() {
   txt(SX + 2, SY + 12, 'Via Stazione Vecchia 2, 6745 Giornico TI, Schweiz', 2.0);
   lab(SX + 2, 249.2, 'Planinhalt');
   txt(SX + 2, 255, 'Grundriss Erdgeschoss und Untergeschoss', 3.5, null, null, null, 700);
-  lab(SX + 2, 261.2, 'Entwurf'); txt(SX + 2, 266.5, 'Peter Märkli, 1986–1992 (Mitarbeit Stefan Bellwalder)', 2.0);
+  lab(SX + 2, 261.2, 'Entwurf'); txt(SX + 2, 266.5, 'Peter Märkli und Stefan Bellwalder, 1989–1992', 2.0);
   lab(SX + 92, 261.2, 'Planart'); txt(SX + 92, 266.5, 'Rekonstruktion des Bestands, nicht maßverbindlich', 2.0);
   o('<rect class="p-ki" x="' + SX + '" y="270" width="70" height="17"/>');
   txt(SX + 2, 273.4, 'Gezeichnet', 1.8, null, 'p-kit');
