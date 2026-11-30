@@ -69,7 +69,7 @@ function init(){
       ['Dorf, Bahn und Brücken …',function(){buildVillage();buildInfra()}],
       ['Licht und Himmel …',function(){
         tagEls=tags.map(function(t){var e=document.createElement('div');e.className=t.m?'tag tag-dim':'tag';e.textContent=t.t;e.hidden=true;stage.appendChild(e);return e});
-        envTagEls=envTags.map(function(t){var e=document.createElement('div');e.className='tag env';e.textContent=t.t;e.hidden=true;stage.appendChild(e);return e});
+        envTagEls=envTags.map(function(t){var e=document.createElement('div');e.className='tag env'+(t.film===2?' lc':'');e.textContent=t.t;e.hidden=true;stage.appendChild(e);return e});
         initPost();if(bloomPass)bloomPass.enabled=false;theme();resize();applySun();bakeEnv()}]
     ];
     function run(i){if(i>=steps.length){setStatus('Grafik wird vorbereitet …');applyHash();requestAnimationFrame(frame);reveal(0);

@@ -86,7 +86,7 @@ function render(t){
     el.hidden=hide});
   /* Orts-Beschriftungen ebenfalls ohne Überdeckung; „La Congiunta“ hat Vorrang */
   var eo=envTags.map(function(tg,i){return i}).sort(function(a2,b2){return (envTags[b2].film===2?1:0)-(envTags[a2].film===2?1:0)});
-  eo.forEach(function(i){var tg=envTags[i];v.copy(tg.p).project(camera);var el=envTagEls[i];var hide=v.z>1||Math.abs(v.x)>1.05||Math.abs(v.y)>1.05||(FILM.on?(!tg.film||FILM.t>=FMT.arrive-1):(r<130||fly||tg.film===2));
+  eo.forEach(function(i){var tg=envTags[i];v.copy(tg.p).project(camera);var el=envTagEls[i];var hide=v.z>1||Math.abs(v.x)>1.05||Math.abs(v.y)>1.05||(FILM.on?(!tg.film||FILM.t>=FMT.arrive-1):(r<130||fly));
     if(!hide){var x=(v.x*0.5+0.5)*w,y=(-v.y*0.5+0.5)*h-12;if(el.hidden)el.hidden=false;if(!tg.bw){tg.bw=el.offsetWidth||90;tg.bh=el.offsetHeight||20}
       /* am Bildrand ganz lesbar halten (schmale Bildschirme) */
       if(tg.bw+8<w)x=Math.max(tg.bw/2+4,Math.min(w-tg.bw/2-4,x));

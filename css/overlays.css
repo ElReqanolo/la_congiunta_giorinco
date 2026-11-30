@@ -51,6 +51,9 @@
 .tag-dim { border-left: 3px solid var(--c-amber); }
 .tag.env { background: var(--c-scrim); color: var(--c-on-scrim); border-color: rgba(255, 255, 255, 0.25); }
 .tag.env::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 14px; background: rgba(255, 255, 255, 0.7); }
+/* das Gebäude selbst: in Bernstein und fett, damit es in der Talansicht sofort auffällt */
+.tag.env.lc { background: var(--c-amber); color: var(--c-on-amber); border-color: var(--c-amber); font-weight: 700; z-index: 1; }
+.tag.env.lc::after { width: 2px; background: var(--c-amber); }
 .walking .tag { display: none !important; }
 
 /* ---------- kurze Hinweise ---------- */
